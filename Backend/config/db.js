@@ -2,7 +2,7 @@ const mongoose = require('mongoose');
 
 const connectDB = async () => {
     try {
-        await mongoose.connect('mongodb+srv://svkunalpatil_db_user:codeshare123@codecollabcluster.a3ct6zw.mongodb.net/?appName=CodeCollabCluster');
+        await mongoose.connect('mongodb+srv://svkunalpatil_db_user:Codeshare123@codecollabcluster.a3ct6zw.mongodb.net/?appName=CodeCollabCluster');
         console.log('Connected to MongoDB...');
     } catch (err) {
         console.error('Could not connect to MongoDB...', err);
